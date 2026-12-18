@@ -1,0 +1,19 @@
+{
+  "name": "email-cgi",
+  "version": "1.0.0",
+  "description": "Email CGI Bot — port a Node.js del servicio FastAPI para Hostinger (sondeo por cron + aviso push de Gmail)",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "poll": "node poll.js",
+    "test": "node test/run.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2"
+  }
+}
