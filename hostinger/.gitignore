@@ -4,3 +4,8 @@ data/
 assets/logo.png
 *.log
 test/.work/
+.env.*
+!.env.example
+tmp/
+*.bak-*
+*.prev-*
